@@ -9276,7 +9276,7 @@
    "id": "trovimap-382244-41963887",
    "fuente": "Trovimap",
    "titulo": "Planta baja en venta en Almoradi, Comunidad valenciana Almoradí VBS483. ~~Acogedora vivien",
-   "precio": 109899.0,
+   "precio": 103000.0,
    "precio_antes": null,
    "m2": 80,
    "hab": 2,
@@ -9292,6 +9292,10 @@
     [
      "2026-11-27",
      109899.0
+    ],
+    [
+     "2026-11-29",
+     103000.0
     ]
    ],
    "aviso": null
@@ -9596,6 +9600,30 @@
    ],
    "duplicado_de": "trovimap-510062-41376354",
    "aviso": null
+  },
+  "trovimap-382244-41973848": {
+   "id": "trovimap-382244-41973848",
+   "fuente": "Trovimap",
+   "titulo": "Chalet en venta en Aspe, Pedanías Oeste Aspe 29838. Casa de campo situada en la zona de La",
+   "precio": 97260.0,
+   "precio_antes": null,
+   "m2": 75,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-41973848",
+   "texto": "1.297 €/m² 75 m² 2 1 Casa Compra - Agente Inmobiliario Chalet en venta en Aspe, Pedanías Oeste Aspe 29838. Casa de campo situada en la zona de La Horna, cerca del pueblo de Aspe, una excelente oportunidad para quienes buscan crear una vivienda a su g",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-11-29",
+   "ultima_vez": "2026-11-29",
+   "historial": [
+    [
+     "2026-11-29",
+     97260.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-41968190"
   }
  },
  "estado_previo": {
@@ -9612,7 +9640,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-11-29T01:06+00:00",
+ "actualizado": "2026-11-29T03:58+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
