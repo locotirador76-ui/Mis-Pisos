@@ -9508,7 +9508,7 @@
    "id": "trovimap-524207-41967526",
    "fuente": "Trovimap",
    "titulo": "🏡 Luminoso apartamento de 2 dormitorios con piscina comunitaria y balcón Almoradí. Almorad",
-   "precio": 109900.0,
+   "precio": 103000.0,
    "precio_antes": null,
    "m2": 80,
    "hab": 2,
@@ -9524,6 +9524,10 @@
     [
      "2026-11-27",
      109900.0
+    ],
+    [
+     "2026-11-29",
+     103000.0
     ]
    ],
    "aviso": null
@@ -9641,7 +9645,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-11-29T07:10+00:00",
+ "actualizado": "2026-11-29T09:55+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
