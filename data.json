@@ -9629,6 +9629,105 @@
    ],
    "duplicado_de": "trovimap-310737-41968190",
    "aviso": null
+  },
+  "trovimap-382244-41978498": {
+   "id": "trovimap-382244-41978498",
+   "fuente": "Trovimap",
+   "titulo": "Adosada en venta en Almoradi, Campo Almoradí IPPI. Se ofrece en venta este adosado situado",
+   "precio": 65500.0,
+   "precio_antes": null,
+   "m2": 110,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/382244-41978498",
+   "texto": "595 €/m² 110 m² 3 1 Unifamiliar Pareada Compra - Agente Inmobiliario Adosada en venta en Almoradi, Campo Almoradí IPPI. Se ofrece en venta este adosado situado en la tranquila zona de campo de Almoradí, una excelente oportunidad para quienes buscan una vivienda co",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (595 €/m²): comprueba por qué",
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-11-30",
+   "historial": [
+    [
+     "2026-11-30",
+     65500.0
+    ]
+   ],
+   "duplicado_de": "trovimap-464693-41968579"
+  },
+  "trovimap-382244-41978774": {
+   "id": "trovimap-382244-41978774",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Catral, C- COMUNIDAD VALENCIANA Catral 002_2026. Descubre esta acogedora ",
+   "precio": 105000.0,
+   "precio_antes": null,
+   "m2": 88,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Catral",
+   "url": "https://www.trovimap.com/inmueble/382244-41978774",
+   "texto": "1.193 €/m² 88 m² 2 1 Piso Compra - Agente Inmobiliario Piso en venta en Catral, C- COMUNIDAD VALENCIANA Catral 002_2026. Descubre esta acogedora vivienda de 70 m2, ideal tanto como residencia habitual, segunda vivienda o inversión.~~La vivienda dispone de 2 dor",
+   "riesgo": "inversión",
+   "incompleto": false,
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-11-30",
+   "historial": [
+    [
+     "2026-11-30",
+     105000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41764425"
+  },
+  "trovimap-382244-41978705": {
+   "id": "trovimap-382244-41978705",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Aspe, Centro Aspe 29815. ¡Atención, amantes de la renovación y el buen gu",
+   "precio": 98000.0,
+   "precio_antes": null,
+   "m2": 115,
+   "hab": 4,
+   "banos": 2,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-41978705",
+   "texto": "852 €/m² 115 m² 4 2 Piso Compra - Agente Inmobiliario Piso en venta en Aspe, Centro Aspe 29815. ¡Atención, amantes de la renovación y el buen gusto! Te presentamos este encantador piso en pleno centro de Aspe que grita \\\\\\'Potencial\\\\\\' a",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (852 €/m²): comprueba por qué",
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-11-30",
+   "historial": [
+    [
+     "2026-11-30",
+     98000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-41762676"
+  },
+  "trovimap-382244-41978475": {
+   "id": "trovimap-382244-41978475",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Centro Aspe 29816. Descubre esta maravillosa oportunidad en pleno c",
+   "precio": 62050.0,
+   "precio_antes": null,
+   "m2": 116,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-41978475",
+   "texto": "535 €/m² 116 m² 3 1 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Centro Aspe 29816. Descubre esta maravillosa oportunidad en pleno centro histórico de Aspe. Esta acogedora casa cuenta con una superficie construida de 116 m2 y e",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (534 €/m²): comprueba por qué",
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-11-30",
+   "historial": [
+    [
+     "2026-11-30",
+     62050.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-41762675"
   }
  },
  "estado_previo": {
@@ -9645,7 +9744,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-11-30T01:14+00:00",
+ "actualizado": "2026-11-30T04:13+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
