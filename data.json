@@ -6685,7 +6685,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-08",
-   "ultima_vez": "2026-11-19",
+   "ultima_vez": "2026-12-01",
    "historial": [
     [
      "2026-11-08",
@@ -9779,6 +9779,29 @@
     ]
    ],
    "duplicado_de": "trovimap-382244-41777099"
+  },
+  "trovimap-484724-41990777": {
+   "id": "trovimap-484724-41990777",
+   "fuente": "Trovimap",
+   "titulo": "Venta de Piso en Almoradí (Alicante/Alacant) Almoradí ¡OPORTUNIDAD VENTA SIN POSESIÓN - AL",
+   "precio": 110000.0,
+   "precio_antes": null,
+   "m2": 102,
+   "hab": 2,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/484724-41990777",
+   "texto": "1.078 €/m² 102 m² 2 2 Nuevo Piso Compra - Agente Inmobiliario Venta de Piso en Almoradí (Alicante/Alacant) Almoradí ¡OPORTUNIDAD VENTA SIN POSESIÓN - ALQUILADO! LEA LAS CONDICIONES a continuación..LA FOTO NO IDENTIFICA EL INMUEBLE EXACTO, SOLO LA ZONA.CONDICIONES ES",
+   "riesgo": "SIN POSESIÓN",
+   "incompleto": false,
+   "primera_vez": "2026-12-01",
+   "ultima_vez": "2026-12-01",
+   "historial": [
+    [
+     "2026-12-01",
+     110000.0
+    ]
+   ]
   }
  },
  "estado_previo": {
@@ -9795,7 +9818,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-01T08:28+00:00",
+ "actualizado": "2026-12-01T11:20+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -10010,7 +10033,8 @@
   "Aspe|97260|99|3": "trovimap-310737-41962564",
   "Almoradí|103000|80|2": "trovimap-524207-41967526",
   "Almoradí|65500|110|3": "trovimap-464693-41968579",
-  "Aspe|97260|75|2": "trovimap-310737-41968190"
+  "Aspe|97260|75|2": "trovimap-310737-41968190",
+  "Almoradí|110000|102|2": "trovimap-484724-41990777"
  },
  "zonas_base": [
   "Agost",
