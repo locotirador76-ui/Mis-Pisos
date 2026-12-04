@@ -1065,7 +1065,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-01",
-   "ultima_vez": "2026-12-02",
+   "ultima_vez": "2026-12-04",
    "historial": [
     [
      "2026-11-01",
@@ -1195,7 +1195,7 @@
    "incompleto": false,
    "aviso": null,
    "primera_vez": "2026-11-01",
-   "ultima_vez": "2026-12-01",
+   "ultima_vez": "2026-12-04",
    "historial": [
     [
      "2026-11-01",
@@ -1331,7 +1331,7 @@
    "incompleto": false,
    "aviso": "muy barato por m² (873 €/m²): comprueba por qué",
    "primera_vez": "2026-11-01",
-   "ultima_vez": "2026-11-20",
+   "ultima_vez": "2026-12-04",
    "historial": [
     [
      "2026-11-01",
@@ -9880,7 +9880,179 @@
      119000.0
     ]
    ],
-   "duplicado_de": "trovimap-382244-41780530"
+   "duplicado_de": "trovimap-382244-41780530",
+   "aviso": null
+  },
+  "trovimap-381187-40209782": {
+   "id": "trovimap-381187-40209782",
+   "fuente": "Trovimap",
+   "titulo": "Piso Encantador en Almoradí con Ascensor Descubre la oportunidad de vivir en un hermoso ap",
+   "precio": 111200.0,
+   "precio_antes": null,
+   "m2": 69,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-40209782",
+   "texto": "1.612 €/m² 69 m² 2 1 Piso Compra - Agente Inmobiliario Piso Encantador en Almoradí con Ascensor Descubre la oportunidad de vivir en un hermoso apartamento ubicado en la tranquila y acogedora zona de Avda. Doctor Marañón, Almoradí. Este inmueble c",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     111200.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41744757"
+  },
+  "trovimap-381187-39939958": {
+   "id": "trovimap-381187-39939958",
+   "fuente": "Trovimap",
+   "titulo": "Oportunidad de inversión: piso con inquilino Almoradí Se vende piso en primera planta con ",
+   "precio": 75000.0,
+   "precio_antes": 85000.0,
+   "m2": 79,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-39939958",
+   "texto": "85.000 € 79 m² 3 1 Piso Compra - Agente Inmobiliario Oportunidad de inversión: piso con inquilino Almoradí Se vende piso en primera planta con 3 dormitorios dobles y 1 baño completo amplio. Dispone de un patio interior privado, y el salón y el dormitorio pr",
+   "riesgo": "inversión",
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     85000.0
+    ],
+    [
+     "2026-12-04",
+     75000.0
+    ]
+   ]
+  },
+  "trovimap-381187-40671615": {
+   "id": "trovimap-381187-40671615",
+   "fuente": "Trovimap",
+   "titulo": "Amplio Apartamento Reformado en Almoradí Almoradí Descubre este encantador apartamento ubi",
+   "precio": 99000.0,
+   "precio_antes": null,
+   "m2": 105,
+   "hab": 4,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-40671615",
+   "texto": "943 €/m² 105 m² 4 2 Piso Compra - Agente Inmobiliario Amplio Apartamento Reformado en Almoradí Almoradí Descubre este encantador apartamento ubicado en la codiciada zona del Colegio Pascual Andreu de Almoradí. Con una generosa superficie construida de 10",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     99000.0
+    ]
+   ]
+  },
+  "trovimap-381187-41173626": {
+   "id": "trovimap-381187-41173626",
+   "fuente": "Trovimap",
+   "titulo": "Amplia Casa en Benejúzar para Reformar Almoradí Descubre esta amplia propiedad ubicada en ",
+   "precio": 95000.0,
+   "precio_antes": 98000.0,
+   "m2": 209,
+   "hab": 7,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-41173626",
+   "texto": "98.000 € 209 m² 7 2 Casa Compra - Agente Inmobiliario Amplia Casa en Benejúzar para Reformar Almoradí Descubre esta amplia propiedad ubicada en el corazón de Benejúzar, a solo 25 km del mar. Con una superficie de construcción de 209 m2, esta casa ofrec",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (454 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     98000.0
+    ],
+    [
+     "2026-12-04",
+     95000.0
+    ]
+   ]
+  },
+  "trovimap-381187-40187246": {
+   "id": "trovimap-381187-40187246",
+   "fuente": "Trovimap",
+   "titulo": "Piso en Almoradí Centro Almoradí Te presentamos esta encantador piso situado en el corazón",
+   "precio": 103000.0,
+   "precio_antes": null,
+   "m2": 87,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-40187246",
+   "texto": "1.184 €/m² 87 m² 2 1 Casa Compra - Agente Inmobiliario Piso en Almoradí Centro Almoradí Te presentamos esta encantador piso situado en el corazón de Almoradí, específicamente en la emblemática zona del centro. una superficie construida de",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     103000.0
+    ]
+   ]
+  },
+  "trovimap-381187-39629871": {
+   "id": "trovimap-381187-39629871",
+   "fuente": "Trovimap",
+   "titulo": "Acogedora Casa en Almoradí Almoradí Descubre esta encantadora casa ubicada en la carretera",
+   "precio": 110000.0,
+   "precio_antes": null,
+   "m2": 88,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-39629871",
+   "texto": "1.250 €/m² 88 m² 3 1 Casa Compra - Agente Inmobiliario Acogedora Casa en Almoradí Almoradí Descubre esta encantadora casa ubicada en la carretera que une Almoradí con Orihuela, un lugar idóneo para quienes buscan tranquilidad sin alejarse de",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     110000.0
+    ]
+   ]
+  },
+  "trovimap-310737-42014582": {
+   "id": "trovimap-310737-42014582",
+   "fuente": "Trovimap",
+   "titulo": "SE VENDE CASA PARA ENTRAR A VIVIR EN ASPE Aspe ¡Oportunidad en el centro de Aspe! Se vende",
+   "precio": 91050.0,
+   "precio_antes": null,
+   "m2": 96,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/310737-42014582",
+   "texto": "948 €/m² 96 m² 2 1 Nuevo Casa Compra - Agente Inmobiliario SE VENDE CASA PARA ENTRAR A VIVIR EN ASPE Aspe ¡Oportunidad en el centro de Aspe! Se vende acogedora casa lista para entrar a vivir, situada en una ubicación cómoda y bien comunicada, rodeada de se",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-04",
+   "ultima_vez": "2026-12-04",
+   "historial": [
+    [
+     "2026-12-04",
+     91050.0
+    ]
+   ]
   }
  },
  "estado_previo": {
@@ -9897,7 +10069,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-04T04:07+00:00",
+ "actualizado": "2026-12-04T14:41+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -10113,7 +10285,13 @@
   "Almoradí|103000|80|2": "trovimap-524207-41967526",
   "Almoradí|65500|110|3": "trovimap-464693-41968579",
   "Aspe|97260|75|2": "trovimap-310737-41968190",
-  "Almoradí|110000|102|2": "trovimap-484724-41990777"
+  "Almoradí|110000|102|2": "trovimap-484724-41990777",
+  "Almoradí|75000|79|3": "trovimap-381187-39939958",
+  "Almoradí|99000|105|4": "trovimap-381187-40671615",
+  "Almoradí|95000|209|7": "trovimap-381187-41173626",
+  "Almoradí|103000|87|2": "trovimap-381187-40187246",
+  "Almoradí|110000|88|3": "trovimap-381187-39629871",
+  "Aspe|91050|96|2": "trovimap-310737-42014582"
  },
  "zonas_base": [
   "Agost",
