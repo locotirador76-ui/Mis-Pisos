@@ -10111,7 +10111,8 @@
      109999.0
     ]
    ],
-   "duplicado_de": "trovimap-381187-41785219"
+   "duplicado_de": "trovimap-381187-41785219",
+   "aviso": null
   },
   "trovimap-382244-42015790": {
    "id": "trovimap-382244-42015790",
@@ -10135,7 +10136,56 @@
      91050.0
     ]
    ],
-   "duplicado_de": "trovimap-310737-42014582"
+   "duplicado_de": "trovimap-310737-42014582",
+   "aviso": null
+  },
+  "trovimap-524207-42017549": {
+   "id": "trovimap-524207-42017549",
+   "fuente": "Trovimap",
+   "titulo": "🏡 Magnífica planta baja lista para entrar a vivir en Almoradí ✨ con Ascensor Descubre este",
+   "precio": 109999.0,
+   "precio_antes": null,
+   "m2": 80,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/524207-42017549",
+   "texto": "1.375 €/m² 80 m² 2 1 Nuevo Planta Baja Compra - Agente Inmobiliario 🏡 Magnífica planta baja lista para entrar a vivir en Almoradí ✨ con Ascensor Descubre este maravilloso apartamento en planta baja con 80 m2 construidos y orientación sur, diseñado para ofrecer el máximo confort y una excelente",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-05",
+   "ultima_vez": "2026-12-05",
+   "historial": [
+    [
+     "2026-12-05",
+     109999.0
+    ]
+   ],
+   "duplicado_de": "trovimap-381187-41785219"
+  },
+  "trovimap-389083-42017981": {
+   "id": "trovimap-389083-42017981",
+   "fuente": "Trovimap",
+   "titulo": "Oportunidad de Casa de Campo en Venta Crevillent Casa de Campo en venta para reformar . La",
+   "precio": 103500.0,
+   "precio_antes": null,
+   "m2": 260,
+   "hab": 5,
+   "banos": 2,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/389083-42017981",
+   "texto": "398 €/m² 260 m² 5 2 Nuevo Casa De Campo Compra - Agente Inmobiliario Oportunidad de Casa de Campo en Venta Crevillent Casa de Campo en venta para reformar . La propiedad está ubicada en la zona de San Felipe Neri, cerca de el Parque Natual de El Hondo. Camino de fácil",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (398 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-05",
+   "ultima_vez": "2026-12-05",
+   "historial": [
+    [
+     "2026-12-05",
+     103500.0
+    ]
+   ]
   }
  },
  "estado_previo": {
@@ -10152,7 +10202,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-05T07:28+00:00",
+ "actualizado": "2026-12-05T17:55+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -10225,7 +10275,7 @@
   "Almoradí|75000|121|4": "trovimap-310922-41538947",
   "Almoradí|84000|118|4": "trovimap-310832-41592815",
   "Almoradí|104900|127|3": "trovimap-310832-40799861",
-  "Almoradí|99900|115|2": "trovimap-519334-41586763",
+  "Almoradí|99000|115|2": "trovimap-519334-41586763",
   "Almoradí|120000|140|3": "trovimap-382244-39399049",
   "Almoradí|116000|100|3": "trovimap-382244-40492194",
   "Almoradí|116219|110|3": "trovimap-489354-31278954",
@@ -10374,7 +10424,8 @@
   "Almoradí|95000|209|7": "trovimap-381187-41173626",
   "Almoradí|103000|87|2": "trovimap-381187-40187246",
   "Almoradí|110000|88|3": "trovimap-381187-39629871",
-  "Aspe|91050|96|2": "trovimap-310737-42014582"
+  "Aspe|91050|96|2": "trovimap-310737-42014582",
+  "Crevillent|103500|260|5": "trovimap-389083-42017981"
  },
  "zonas_base": [
   "Agost",
