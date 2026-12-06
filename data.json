@@ -10259,7 +10259,8 @@
      "2026-12-06",
      115000.0
     ]
-   ]
+   ],
+   "aviso": null
   },
   "trovimap-382244-42022615": {
    "id": "trovimap-382244-42022615",
@@ -10307,7 +10308,79 @@
      "2026-12-06",
      107000.0
     ]
+   ],
+   "aviso": null
+  },
+  "trovimap-381187-42029122": {
+   "id": "trovimap-381187-42029122",
+   "fuente": "Trovimap",
+   "titulo": "¡Amplio piso en Almoradí, ideal para disfrutar de la comodidad y la vida en familia! Almor",
+   "precio": 75000.0,
+   "precio_antes": null,
+   "m2": 113,
+   "hab": 4,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-42029122",
+   "texto": "664 €/m² 113 m² 4 2 Nuevo Piso Compra - Agente Inmobiliario ¡Amplio piso en Almoradí, ideal para disfrutar de la comodidad y la vida en familia! Almoradí Descubre esta vivienda situada en Almoradí, una localidad que ofrece todos los servicios necesarios para disfrutar de una vida cómoda y tranquila.Se t",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (663 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06",
+   "historial": [
+    [
+     "2026-12-06",
+     75000.0
+    ]
    ]
+  },
+  "trovimap-381187-41494803": {
+   "id": "trovimap-381187-41494803",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Almoradí – Para reformar Almoradí ¡Oportunidad en Almoradí! Piso de 3 hab",
+   "precio": 87000.0,
+   "precio_antes": null,
+   "m2": 86,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/381187-41494803",
+   "texto": "1.012 €/m² 86 m² 3 1 Piso Compra - Agente Inmobiliario Piso en venta en Almoradí – Para reformar Almoradí ¡Oportunidad en Almoradí! Piso de 3 habitaciones y 1 baño, ideal tanto para vivir como para inversión.La vivienda se encuentra lista para entrar a viv",
+   "riesgo": "inversión",
+   "incompleto": false,
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06",
+   "historial": [
+    [
+     "2026-12-06",
+     87000.0
+    ]
+   ]
+  },
+  "trovimap-411412-42029226": {
+   "id": "trovimap-411412-42029226",
+   "fuente": "Trovimap",
+   "titulo": "SE VENDE PISO con Ascensor Se vende piso de 86 m2, reformado, con 3 habitaciones,salón, co",
+   "precio": 115000.0,
+   "precio_antes": null,
+   "m2": 100,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/411412-42029226",
+   "texto": "1.150 €/m² 100 m² 3 1 Nuevo Piso Compra - Agente Inmobiliario SE VENDE PISO con Ascensor Se vende piso de 86 m2, reformado, con 3 habitaciones,salón, cocina con galería y baño. Suelo de gres, puertas de pino, cocina lacada en blanco y arma",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06",
+   "historial": [
+    [
+     "2026-12-06",
+     115000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-42022990"
   }
  },
  "estado_previo": {
@@ -10324,7 +10397,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-06T07:15+00:00",
+ "actualizado": "2026-12-06T17:48+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -10549,7 +10622,9 @@
   "Aspe|91050|96|2": "trovimap-310737-42014582",
   "Crevillent|103500|260|5": "trovimap-389083-42017981",
   "Crevillent|115000|100|3": "trovimap-382244-42022990",
-  "Crevillent|107000|77|3": "trovimap-519334-41741632"
+  "Crevillent|107000|77|3": "trovimap-519334-41741632",
+  "Almoradí|75000|113|4": "trovimap-381187-42029122",
+  "Almoradí|87000|86|3": "trovimap-381187-41494803"
  },
  "zonas_base": [
   "Agost",
