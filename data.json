@@ -1065,7 +1065,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-01",
-   "ultima_vez": "2026-12-08",
+   "ultima_vez": "2026-12-10",
    "historial": [
     [
      "2026-11-01",
@@ -1763,7 +1763,7 @@
    "id": "trovimap-386974-41570306",
    "fuente": "Trovimap",
    "titulo": "OPORTUNIDAD DE INVERSIÓN EN ALMORADÍ - ALICANTE con Ascensor OPORTUNIDAD DE INVERSIÓN EN A",
-   "precio": 110000.0,
+   "precio": 105000.0,
    "precio_antes": null,
    "m2": 96,
    "hab": 3,
@@ -1787,6 +1787,10 @@
     [
      "2026-12-08",
      110000.0
+    ],
+    [
+     "2026-12-10",
+     105000.0
     ]
    ],
    "aviso": null
@@ -1823,7 +1827,7 @@
    "id": "trovimap-382244-41573523",
    "fuente": "Trovimap",
    "titulo": "Apartamento en venta en Almoradi, Campo de futbol con Ascensor CDR040. OPORTUNIDAD DE INVE",
-   "precio": 112000.0,
+   "precio": 110000.0,
    "precio_antes": null,
    "m2": 96,
    "hab": 3,
@@ -1839,6 +1843,10 @@
     [
      "2026-11-01",
      112000.0
+    ],
+    [
+     "2026-12-10",
+     110000.0
     ]
    ],
    "duplicado_de": "trovimap-386974-41570306",
@@ -10660,6 +10668,154 @@
     ]
    ],
    "aviso": null
+  },
+  "trovimap-382244-42050653": {
+   "id": "trovimap-382244-42050653",
+   "fuente": "Trovimap",
+   "titulo": "Apartamento en venta en Almoradi, Las maromas con Ascensor 526649. ¡Bienvenido a un encant",
+   "precio": 115000.0,
+   "precio_antes": null,
+   "m2": 63,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/382244-42050653",
+   "texto": "1.825 €/m² 63 m² 2 1 Piso Compra - Agente Inmobiliario Apartamento en venta en Almoradi, Las maromas con Ascensor 526649. ¡Bienvenido a un encantador apartamento en la pintoresca Almoradí! La propiedad se encuentra en la primera planta y ofrece una distribución pr",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     115000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41412640"
+  },
+  "trovimap-510062-41133948": {
+   "id": "trovimap-510062-41133948",
+   "fuente": "Trovimap",
+   "titulo": "Fantástica casa pueblo cerca de Almoradí, Alicante, Costa Blanca Almoradí El Moncayo Prope",
+   "precio": 120000.0,
+   "precio_antes": 180000.0,
+   "m2": 180,
+   "hab": 5,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/510062-41133948",
+   "texto": "180.000 € 180 m² 5 2 Casa Compra - Agente Inmobiliario Fantástica casa pueblo cerca de Almoradí, Alicante, Costa Blanca Almoradí El Moncayo Properties pone a la venta esta fantástica casa de pueblo a escasos minutos de la localidad de Almoradí.Esta fantástica propiedad cuenta co",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (666 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     180000.0
+    ],
+    [
+     "2026-12-10",
+     120000.0
+    ]
+   ]
+  },
+  "trovimap-538223-42065305": {
+   "id": "trovimap-538223-42065305",
+   "fuente": "Trovimap",
+   "titulo": "Piso listo para entrar a vivir Crevillent Tu nuevo hogar en el corazón de Crevillent te es",
+   "precio": 110000.0,
+   "precio_antes": null,
+   "m2": 94,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/538223-42065305",
+   "texto": "1.170 €/m² 94 m² 3 1 Nuevo Piso Compra - Agente Inmobiliario Piso listo para entrar a vivir Crevillent Tu nuevo hogar en el corazón de Crevillent te está esperando!Descubre este espectacular piso, en una de las zonas más cotizadas y con más vida del cen",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     110000.0
+    ]
+   ]
+  },
+  "trovimap-382244-42050341": {
+   "id": "trovimap-382244-42050341",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Aspe Aspe PIS0050. ¡INMOBILIARIA ALTARIS presenta tu nuevo hogar en ASPE ",
+   "precio": 99000.0,
+   "precio_antes": null,
+   "m2": 70,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42050341",
+   "texto": "1.414 €/m² 70 m² 3 1 Piso Compra - Agente Inmobiliario Piso en venta en Aspe Aspe PIS0050. ¡INMOBILIARIA ALTARIS presenta tu nuevo hogar en ASPE (ALICANTE)! Te presentamos esta fantástica vivienda reformada situada en la localida",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     99000.0
+    ]
+   ]
+  },
+  "trovimap-382244-42049225": {
+   "id": "trovimap-382244-42049225",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Aspe Aspe 42272. Descubre esta maravillosa casa situada en la encan",
+   "precio": 60000.0,
+   "precio_antes": null,
+   "m2": 142,
+   "hab": 4,
+   "banos": 3,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42049225",
+   "texto": "423 €/m² 142 m² 4 3 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Aspe Aspe 42272. Descubre esta maravillosa casa situada en la encantadora ciudad de Aspe, un lugar ideal tanto para vivir como para invertir. Con una superficie",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (422 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     60000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41730959"
+  },
+  "trovimap-382244-42049187": {
+   "id": "trovimap-382244-42049187",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Aspe Aspe 28327. SE VENDE CASA SOLAR PARA REFORMAR O DERRIBAR EN EL",
+   "precio": 59840.0,
+   "precio_antes": null,
+   "m2": 90,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42049187",
+   "texto": "665 €/m² 90 m² 3 1 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Aspe Aspe 28327. SE VENDE CASA SOLAR PARA REFORMAR O DERRIBAR EN EL CENTRO DE ASPE con 90 m. de superficie construida, 53 m. superficie parcela, 3 habitaciones,",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (664 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "historial": [
+    [
+     "2026-12-10",
+     59840.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-35475200"
   }
  },
  "estado_previo": {
@@ -10676,7 +10832,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-10T02:52+00:00",
+ "actualizado": "2026-12-10T17:58+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -10905,7 +11061,10 @@
   "Almoradí|75000|113|4": "trovimap-381187-42029122",
   "Almoradí|87000|86|3": "trovimap-381187-41494803",
   "Catral|90000|118|4": "trovimap-484724-42045207",
-  "Mutxamel|92000|84|3": "trovimap-484724-42045205"
+  "Mutxamel|92000|84|3": "trovimap-484724-42045205",
+  "Almoradí|120000|180|5": "trovimap-510062-41133948",
+  "Crevillent|110000|94|3": "trovimap-538223-42065305",
+  "Aspe|99000|70|3": "trovimap-382244-42050341"
  },
  "zonas_base": [
   "Agost",
