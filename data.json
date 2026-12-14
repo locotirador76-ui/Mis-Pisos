@@ -1827,7 +1827,7 @@
    "id": "trovimap-382244-41573523",
    "fuente": "Trovimap",
    "titulo": "Apartamento en venta en Almoradi, Campo de futbol con Ascensor CDR040. OPORTUNIDAD DE INVE",
-   "precio": 110000.0,
+   "precio": 105000.0,
    "precio_antes": null,
    "m2": 96,
    "hab": 3,
@@ -1847,6 +1847,10 @@
     [
      "2026-12-10",
      110000.0
+    ],
+    [
+     "2026-12-14",
+     105000.0
     ]
    ],
    "duplicado_de": "trovimap-386974-41570306",
@@ -11340,6 +11344,128 @@
      109950.0
     ]
    ]
+  },
+  "trovimap-382244-42084383": {
+   "id": "trovimap-382244-42084383",
+   "fuente": "Trovimap",
+   "titulo": "Apartamento en venta en Guardamar del Segura, Pueblo Guardamar del Segura Emp6549JMK-107. ",
+   "precio": 119900.0,
+   "precio_antes": null,
+   "m2": 62,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Guardamar del Segura",
+   "url": "https://www.trovimap.com/inmueble/382244-42084383",
+   "texto": "1.934 €/m² 62 m² 3 1 Piso Compra - Agente Inmobiliario Apartamento en venta en Guardamar del Segura, Pueblo Guardamar del Segura Emp6549JMK-107. El Moncayo Properties presenta este exclusivo apartamento ubicado en el corazón de Guardamar del Segura. La vivienda se encuentra e",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-14",
+   "ultima_vez": "2026-12-14",
+   "historial": [
+    [
+     "2026-12-14",
+     119900.0
+    ]
+   ],
+   "duplicado_de": "trovimap-510062-41376354"
+  },
+  "trovimap-348641-42082781": {
+   "id": "trovimap-348641-42082781",
+   "fuente": "Trovimap",
+   "titulo": "Piso En venta en Pueblo 3, Algorfa Almoradí Una gran oportunidad a un precio muy atractivo",
+   "precio": 110000.0,
+   "precio_antes": null,
+   "m2": 133,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/348641-42082781",
+   "texto": "827 €/m² 133 m² 2 1 Nuevo Piso Compra - Agente Inmobiliario Piso En venta en Pueblo 3, Algorfa Almoradí Una gran oportunidad a un precio muy atractivo, a poca distancia a pie de los servicios locales y a solo 5 minutos en coche de La Finca Golf Resort. E",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (827 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-14",
+   "ultima_vez": "2026-12-14",
+   "historial": [
+    [
+     "2026-12-14",
+     110000.0
+    ]
+   ]
+  },
+  "trovimap-382244-42084136": {
+   "id": "trovimap-382244-42084136",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Crevillent, AYUNTAMIENTO con Ascensor VS00161. Esta vivienda de grandes e",
+   "precio": 80000.0,
+   "precio_antes": null,
+   "m2": 120,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/382244-42084136",
+   "texto": "667 €/m² 120 m² 3 1 Piso Compra - Agente Inmobiliario Piso en venta en Crevillent, AYUNTAMIENTO con Ascensor VS00161. Esta vivienda de grandes estancias en pleno centro de la ciudad y el casco histórico, ofrece todas las comodidades de una vivienda en esquina",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (666 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-14",
+   "ultima_vez": "2026-12-14",
+   "historial": [
+    [
+     "2026-12-14",
+     80000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-489324-37638001"
+  },
+  "trovimap-382244-42084135": {
+   "id": "trovimap-382244-42084135",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Crevillent, PURISIMA con Ascensor VS00154. Presentamos una excelente opor",
+   "precio": 80000.0,
+   "precio_antes": null,
+   "m2": 116,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/382244-42084135",
+   "texto": "690 €/m² 116 m² 3 1 Piso Compra - Agente Inmobiliario Piso en venta en Crevillent, PURISIMA con Ascensor VS00154. Presentamos una excelente oportunidad de inversión en Crevillente: un amplio y luminoso piso situado en una finca tranquila con ascensor. Est",
+   "riesgo": "inversión",
+   "incompleto": false,
+   "aviso": "muy barato por m² (689 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-14",
+   "ultima_vez": "2026-12-14",
+   "historial": [
+    [
+     "2026-12-14",
+     80000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-489324-37294301"
+  },
+  "trovimap-382244-42084301": {
+   "id": "trovimap-382244-42084301",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Crevillent, BIBLIOTECA Crevillent 9-12-26. Tu nuevo hogar en el corazón d",
+   "precio": 110000.0,
+   "precio_antes": null,
+   "m2": 94,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/382244-42084301",
+   "texto": "1.170 €/m² 94 m² 3 1 Piso Compra - Agente Inmobiliario Piso en venta en Crevillent, BIBLIOTECA Crevillent 9-12-26. Tu nuevo hogar en el corazón de Crevillent te está esperando! Descubre este espectacular piso, en una de las zonas más cotizadas y con más v",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-14",
+   "ultima_vez": "2026-12-14",
+   "historial": [
+    [
+     "2026-12-14",
+     110000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-538223-42065305"
   }
  },
  "estado_previo": {
@@ -11356,7 +11482,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-14T00:46+00:00",
+ "actualizado": "2026-12-14T18:59+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -11591,7 +11717,8 @@
   "Almoradí|53639|100|3": "trovimap-507872-41059058",
   "Almoradí|99000|91|3": "trovimap-510591-42066350",
   "Almoradí|110000|85|2": "trovimap-478780-41294538",
-  "Almoradí|109950|138|2": "trovimap-524207-42082739"
+  "Almoradí|109950|138|2": "trovimap-524207-42082739",
+  "Almoradí|110000|133|2": "trovimap-348641-42082781"
  },
  "zonas_base": [
   "Agost",
