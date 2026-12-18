@@ -3907,7 +3907,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-02",
-   "ultima_vez": "2026-12-07",
+   "ultima_vez": "2026-12-18",
    "historial": [
     [
      "2026-11-02",
@@ -11761,7 +11761,8 @@
      89000.0
     ]
    ],
-   "duplicado_de": "trovimap-382244-41787422"
+   "duplicado_de": "trovimap-382244-41787422",
+   "aviso": null
   },
   "trovimap-382244-42105329": {
    "id": "trovimap-382244-42105329",
@@ -11803,7 +11804,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-18T05:04+00:00",
+ "actualizado": "2026-12-18T12:30+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -11913,7 +11914,7 @@
   "Crevillent|99000|105|4": "trovimap-384948-40488187",
   "Crevillent|80000|116|3": "trovimap-489324-37294301",
   "Crevillent|80000|120|3": "trovimap-489324-37638001",
-  "Crevillent|117000|84|2": "trovimap-382244-41573594",
+  "Crevillent|116500|84|2": "trovimap-382244-41573594",
   "Crevillent|120000|112|3": "trovimap-382244-39804680",
   "Crevillent|99900|85|3": "trovimap-382244-41769738",
   "Crevillent|89000|85|3": "trovimap-382244-41787422",
