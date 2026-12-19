@@ -4050,7 +4050,7 @@
    "id": "trovimap-384948-40978191",
    "fuente": "Trovimap",
    "titulo": "CASA EN LA ZONA CERCA DEL PASEO CALVARIO Crevillent 🌟 Oportunidad única de adquirir una ca",
-   "precio": 110000.0,
+   "precio": 97000.0,
    "precio_antes": 120000.0,
    "m2": 90,
    "hab": 3,
@@ -4070,6 +4070,10 @@
     [
      "2026-11-02",
      110000.0
+    ],
+    [
+     "2026-12-19",
+     97000.0
     ]
    ],
    "aviso": null
@@ -11836,7 +11840,33 @@
      119000.0
     ]
    ],
-   "duplicado_de": "trovimap-382244-41780530"
+   "duplicado_de": "trovimap-382244-41780530",
+   "aviso": null
+  },
+  "trovimap-484724-42118325": {
+   "id": "trovimap-484724-42118325",
+   "fuente": "Trovimap",
+   "titulo": "Venta casa en San Fulgencio (Alicante) San Fulgencio ¡¡¡ POSIBLE OCUPACIÓN DEL INMUEBLE, N",
+   "precio": 60800.0,
+   "precio_antes": null,
+   "m2": 88,
+   "hab": 2,
+   "banos": 1,
+   "zona": "San Fulgencio",
+   "url": "https://www.trovimap.com/inmueble/484724-42118325",
+   "texto": "691 €/m² 88 m² 2 1 Nuevo Casa Compra - Agente Inmobiliario Venta casa en San Fulgencio (Alicante) San Fulgencio ¡¡¡ POSIBLE OCUPACIÓN DEL INMUEBLE, NO SE PUEDE VISITAR NI FINANCIAR !!!LA FOTO NO IDENTIFICA EL INMUEBLE EXACTO, SOLO LA ZONA.CONDICIONES ESPECIALES",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (690 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-19",
+   "ultima_vez": "2026-12-19",
+   "historial": [
+    [
+     "2026-12-19",
+     60800.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41780230"
   }
  },
  "estado_previo": {
@@ -11853,7 +11883,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-19T09:03+00:00",
+ "actualizado": "2026-12-19T14:57+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
