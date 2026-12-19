@@ -11788,6 +11788,55 @@
     ]
    ],
    "duplicado_de": "trovimap-310729-38813524"
+  },
+  "trovimap-382244-42111482": {
+   "id": "trovimap-382244-42111482",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Catral, CENTRO con Ascensor C140. ¡Descubre tu nuevo hogar! En Hogar Cost",
+   "precio": 82500.0,
+   "precio_antes": null,
+   "m2": 124,
+   "hab": 4,
+   "banos": 1,
+   "zona": "Catral",
+   "url": "https://www.trovimap.com/inmueble/382244-42111482",
+   "texto": "665 €/m² 124 m² 4 1 Piso Compra - Agente Inmobiliario Piso en venta en Catral, CENTRO con Ascensor C140. ¡Descubre tu nuevo hogar! En Hogar Costa te presentamos este impresionante piso ubicado en la segunda planta de un edificio que cuenta con asce",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (665 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-19",
+   "ultima_vez": "2026-12-19",
+   "historial": [
+    [
+     "2026-12-19",
+     82500.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41780364"
+  },
+  "trovimap-382244-42111648": {
+   "id": "trovimap-382244-42111648",
+   "fuente": "Trovimap",
+   "titulo": "Apartamento en venta en Aspe Aspe JJAD7266. <p>Amplia y luminosa vivienda en una ubicación",
+   "precio": 119000.0,
+   "precio_antes": null,
+   "m2": 95,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42111648",
+   "texto": "1.253 €/m² 95 m² 3 1 Piso Compra - Agente Inmobiliario Apartamento en venta en Aspe Aspe JJAD7266. <p>Amplia y luminosa vivienda en una ubicación privilegiada de Aspe</p> <p>Presentamos esta magnífica vivienda de 95 m² c",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-19",
+   "ultima_vez": "2026-12-19",
+   "historial": [
+    [
+     "2026-12-19",
+     119000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41780530"
   }
  },
  "estado_previo": {
@@ -11804,7 +11853,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-19T00:19+00:00",
+ "actualizado": "2026-12-19T09:03+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
