@@ -8898,7 +8898,7 @@
    "incompleto": false,
    "aviso": "muy barato por m² (321 €/m²): comprueba por qué",
    "primera_vez": "2026-11-24",
-   "ultima_vez": "2026-12-15",
+   "ultima_vez": "2026-12-21",
    "historial": [
     [
      "2026-11-24",
@@ -11893,7 +11893,8 @@
      "2026-12-21",
      120000.0
     ]
-   ]
+   ],
+   "aviso": null
   },
   "trovimap-382244-42120973": {
    "id": "trovimap-382244-42120973",
@@ -11942,7 +11943,8 @@
      109999.0
     ]
    ],
-   "duplicado_de": "trovimap-381187-41785219"
+   "duplicado_de": "trovimap-381187-41785219",
+   "aviso": null
   },
   "trovimap-382244-42121066": {
    "id": "trovimap-382244-42121066",
@@ -11966,7 +11968,8 @@
      91050.0
     ]
    ],
-   "duplicado_de": "trovimap-310737-42014582"
+   "duplicado_de": "trovimap-310737-42014582",
+   "aviso": null
   }
  },
  "estado_previo": {
@@ -11983,7 +11986,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-21T05:17+00:00",
+ "actualizado": "2026-12-21T14:55+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
