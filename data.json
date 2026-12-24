@@ -1378,7 +1378,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-01",
-   "ultima_vez": "2026-11-05",
+   "ultima_vez": "2026-12-24",
    "historial": [
     [
      "2026-11-01",
@@ -6729,7 +6729,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-08",
-   "ultima_vez": "2026-12-21",
+   "ultima_vez": "2026-12-24",
    "historial": [
     [
      "2026-11-08",
@@ -10726,7 +10726,7 @@
    "id": "trovimap-510062-41133948",
    "fuente": "Trovimap",
    "titulo": "Fantástica casa pueblo cerca de Almoradí, Alicante, Costa Blanca Almoradí El Moncayo Prope",
-   "precio": 120000.0,
+   "precio": 115000.0,
    "precio_antes": 180000.0,
    "m2": 180,
    "hab": 5,
@@ -10736,7 +10736,7 @@
    "texto": "180.000 € 180 m² 5 2 Casa Compra - Agente Inmobiliario Fantástica casa pueblo cerca de Almoradí, Alicante, Costa Blanca Almoradí El Moncayo Properties pone a la venta esta fantástica casa de pueblo a escasos minutos de la localidad de Almoradí.Esta fantástica propiedad cuenta co",
    "riesgo": null,
    "incompleto": false,
-   "aviso": "muy barato por m² (666 €/m²): comprueba por qué",
+   "aviso": "muy barato por m² (638 €/m²): comprueba por qué",
    "primera_vez": "2026-12-10",
    "ultima_vez": "2026-12-24",
    "historial": [
@@ -10747,6 +10747,10 @@
     [
      "2026-12-10",
      120000.0
+    ],
+    [
+     "2026-12-24",
+     115000.0
     ]
    ]
   },
@@ -12127,6 +12131,79 @@
    ],
    "duplicado_de": "trovimap-382244-39387805",
    "aviso": null
+  },
+  "trovimap-381943-42146074": {
+   "id": "trovimap-381943-42146074",
+   "fuente": "Trovimap",
+   "titulo": "Piso En venta en San Sebastian, Crevillent con Ascensor",
+   "precio": 120000.0,
+   "precio_antes": null,
+   "m2": 120,
+   "hab": 4,
+   "banos": 2,
+   "zona": "Crevillent",
+   "url": "https://www.trovimap.com/inmueble/381943-42146074",
+   "texto": "1.000 €/m² 120 m² 4 2 Nuevo Piso Compra - Agente Inmobiliario Piso En venta en San Sebastian, Crevillent con Ascensor",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-24",
+   "ultima_vez": "2026-12-24",
+   "historial": [
+    [
+     "2026-12-24",
+     120000.0
+    ]
+   ]
+  },
+  "trovimap-382244-42138921": {
+   "id": "trovimap-382244-42138921",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Aspe, La Serranica - Sagrado Corazón Aspe 29770. Descubre este encantador",
+   "precio": 107260.0,
+   "precio_antes": null,
+   "m2": 145,
+   "hab": 4,
+   "banos": 2,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42138921",
+   "texto": "740 €/m² 145 m² 4 2 Piso Compra - Agente Inmobiliario Piso en venta en Aspe, La Serranica - Sagrado Corazón Aspe 29770. Descubre este encantador piso de tercera planta, ubicado en la tranquila y solicitada zona de La Serránica - Sagrado Corazón en Aspe. Con una s",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (739 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-24",
+   "ultima_vez": "2026-12-24",
+   "historial": [
+    [
+     "2026-12-24",
+     107260.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-41426834"
+  },
+  "trovimap-382244-42138519": {
+   "id": "trovimap-382244-42138519",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Centro Aspe 29694. Inmobiliaria San José pone a la venta una excele",
+   "precio": 51050.0,
+   "precio_antes": null,
+   "m2": 140,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42138519",
+   "texto": "365 €/m² 140 m² 2 1 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Centro Aspe 29694. Inmobiliaria San José pone a la venta una excelente oportunidad de inversión en Aspe. Se trata de un amplio casa solar con una superficie const",
+   "riesgo": "inversión",
+   "incompleto": false,
+   "aviso": "muy barato por m² (364 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-24",
+   "ultima_vez": "2026-12-24",
+   "historial": [
+    [
+     "2026-12-24",
+     51050.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-40870339"
   }
  },
  "estado_previo": {
@@ -12143,7 +12220,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-24T01:21+00:00",
+ "actualizado": "2026-12-24T10:07+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -12386,7 +12463,8 @@
   "Catral|72000|130|3": "trovimap-398050-42093958",
   "Crevillent|34000|62|2": "trovimap-513055-40848863",
   "Santa Pola|120000|67|3": "trovimap-479204-39134076",
-  "Almoradí|115000|97|3": "trovimap-510591-42122592"
+  "Almoradí|115000|97|3": "trovimap-510591-42122592",
+  "Crevillent|120000|120|4": "trovimap-381943-42146074"
  },
  "zonas_base": [
   "Agost",
