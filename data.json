@@ -8906,7 +8906,7 @@
    "incompleto": false,
    "aviso": "muy barato por m² (321 €/m²): comprueba por qué",
    "primera_vez": "2026-11-24",
-   "ultima_vez": "2026-12-24",
+   "ultima_vez": "2026-12-25",
    "historial": [
     [
      "2026-11-24",
@@ -11053,7 +11053,7 @@
    "id": "trovimap-382244-42074656",
    "fuente": "Trovimap",
    "titulo": "Casa en venta en Almoradi, Comunidad valenciana Almoradí Emp6488M. El Moncayo Properties p",
-   "precio": 120000.0,
+   "precio": 115000.0,
    "precio_antes": null,
    "m2": 180,
    "hab": 5,
@@ -11063,13 +11063,17 @@
    "texto": "667 €/m² 180 m² 5 2 Casa Compra - Agente Inmobiliario Casa en venta en Almoradi, Comunidad valenciana Almoradí Emp6488M. El Moncayo Properties pone a la venta esta fantástica casa de pueblo a escasos minutos de la localidad de Almoradí. Esta fantástica propied",
    "riesgo": null,
    "incompleto": false,
-   "aviso": "muy barato por m² (666 €/m²): comprueba por qué",
+   "aviso": "muy barato por m² (638 €/m²): comprueba por qué",
    "primera_vez": "2026-12-12",
    "ultima_vez": "2026-12-25",
    "historial": [
     [
      "2026-12-12",
      120000.0
+    ],
+    [
+     "2026-12-25",
+     115000.0
     ]
    ],
    "duplicado_de": "trovimap-510062-41133948"
@@ -12205,6 +12209,77 @@
     ]
    ],
    "duplicado_de": "trovimap-310737-40870339"
+  },
+  "trovimap-382244-42148511": {
+   "id": "trovimap-382244-42148511",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Almoradi, Colegio canales y martinez con Ascensor 01921. Oportunidad para",
+   "precio": 119900.0,
+   "precio_antes": null,
+   "m2": 87,
+   "hab": 2,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/382244-42148511",
+   "texto": "1.378 €/m² 87 m² 2 2 Piso Compra - Agente Inmobiliario Piso en venta en Almoradi, Colegio canales y martinez con Ascensor 01921. Oportunidad para quienes buscan una vivienda cómoda, luminosa y preparada para disfrutar desde el primer día. Esta planta baja de esquina, si",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-25",
+   "ultima_vez": "2026-12-25",
+   "historial": [
+    [
+     "2026-12-25",
+     119900.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310832-41143385"
+  },
+  "trovimap-484095-42155234": {
+   "id": "trovimap-484095-42155234",
+   "fuente": "Trovimap",
+   "titulo": "Vivienda en planta baja en Almoradí con financiación al 100% con Ascensor Vivienda en plan",
+   "precio": 93000.0,
+   "precio_antes": null,
+   "m2": 80,
+   "hab": 2,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/484095-42155234",
+   "texto": "1.163 €/m² 80 m² 2 2 Nuevo Piso Compra - Agente Inmobiliario Vivienda en planta baja en Almoradí con financiación al 100% con Ascensor Vivienda en planta baja de 93 m2 situada en el barrio de El Saladar, en Almoradí, Alicante. El inmueble se distribuye en un luminoso salón-comedor, co",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-25",
+   "ultima_vez": "2026-12-25",
+   "historial": [
+    [
+     "2026-12-25",
+     93000.0
+    ]
+   ]
+  },
+  "trovimap-382244-42148410": {
+   "id": "trovimap-382244-42148410",
+   "fuente": "Trovimap",
+   "titulo": "Apartamento en venta en Almoradi, Centro con Ascensor CV02106. Presentamos un atractivo ap",
+   "precio": 109000.0,
+   "precio_antes": null,
+   "m2": 75,
+   "hab": 2,
+   "banos": 1,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/382244-42148410",
+   "texto": "1.453 €/m² 75 m² 2 1 Piso Compra - Agente Inmobiliario Apartamento en venta en Almoradi, Centro con Ascensor CV02106. Presentamos un atractivo apartamento situado en el corazón de Almoradi, una ubicación privilegiada que combina comodidad y accesibilidad. Est",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-25",
+   "ultima_vez": "2026-12-25",
+   "historial": [
+    [
+     "2026-12-25",
+     109000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41721052"
   }
  },
  "estado_previo": {
@@ -12221,7 +12296,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-25T01:14+00:00",
+ "actualizado": "2026-12-25T10:14+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -12465,7 +12540,8 @@
   "Crevillent|34000|62|2": "trovimap-513055-40848863",
   "Santa Pola|120000|67|3": "trovimap-479204-39134076",
   "Almoradí|115000|97|3": "trovimap-510591-42122592",
-  "Crevillent|120000|120|4": "trovimap-381943-42146074"
+  "Crevillent|120000|120|4": "trovimap-381943-42146074",
+  "Almoradí|93000|80|2": "trovimap-484095-42155234"
  },
  "zonas_base": [
   "Agost",
