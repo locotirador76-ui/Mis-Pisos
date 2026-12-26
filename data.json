@@ -6729,7 +6729,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-08",
-   "ultima_vez": "2026-12-25",
+   "ultima_vez": "2026-12-26",
    "historial": [
     [
      "2026-11-08",
@@ -12283,6 +12283,80 @@
    ],
    "duplicado_de": "trovimap-382244-41721052",
    "aviso": null
+  },
+  "trovimap-382244-42156919": {
+   "id": "trovimap-382244-42156919",
+   "fuente": "Trovimap",
+   "titulo": "Piso en venta en Almoradi, Comunidad valenciana con Ascensor A. Vivienda en planta baja de",
+   "precio": 93000.0,
+   "precio_antes": null,
+   "m2": 80,
+   "hab": 2,
+   "banos": 2,
+   "zona": "Almoradí",
+   "url": "https://www.trovimap.com/inmueble/382244-42156919",
+   "texto": "1.163 €/m² 80 m² 2 2 Piso Compra - Agente Inmobiliario Piso en venta en Almoradi, Comunidad valenciana con Ascensor A. Vivienda en planta baja de 93 m2 situada en el barrio de El Saladar, en Almoradí, Alicante. El inmueble se distribuye en un luminoso salón-comedor,",
+   "riesgo": null,
+   "incompleto": false,
+   "primera_vez": "2026-12-26",
+   "ultima_vez": "2026-12-26",
+   "historial": [
+    [
+     "2026-12-26",
+     93000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-484095-42155234"
+  },
+  "trovimap-382244-42156631": {
+   "id": "trovimap-382244-42156631",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Aspe Aspe 42272. Descubre esta maravillosa casa situada en la encan",
+   "precio": 60000.0,
+   "precio_antes": null,
+   "m2": 142,
+   "hab": 4,
+   "banos": 3,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42156631",
+   "texto": "423 €/m² 142 m² 4 3 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Aspe Aspe 42272. Descubre esta maravillosa casa situada en la encantadora ciudad de Aspe, un lugar ideal tanto para vivir como para invertir. Con una superficie",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (422 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-26",
+   "ultima_vez": "2026-12-26",
+   "historial": [
+    [
+     "2026-12-26",
+     60000.0
+    ]
+   ],
+   "duplicado_de": "trovimap-382244-41730959"
+  },
+  "trovimap-382244-42156520": {
+   "id": "trovimap-382244-42156520",
+   "fuente": "Trovimap",
+   "titulo": "Casa en venta en Aspe, Aspe Aspe 28327. SE VENDE CASA SOLAR PARA REFORMAR O DERRIBAR EN EL",
+   "precio": 59840.0,
+   "precio_antes": null,
+   "m2": 90,
+   "hab": 3,
+   "banos": 1,
+   "zona": "Aspe",
+   "url": "https://www.trovimap.com/inmueble/382244-42156520",
+   "texto": "665 €/m² 90 m² 3 1 Casa Compra - Agente Inmobiliario Casa en venta en Aspe, Aspe Aspe 28327. SE VENDE CASA SOLAR PARA REFORMAR O DERRIBAR EN EL CENTRO DE ASPE con 90 m. de superficie construida, 53 m. superficie parcela, 3 habitaciones,",
+   "riesgo": null,
+   "incompleto": false,
+   "aviso": "muy barato por m² (664 €/m²): comprueba por qué",
+   "primera_vez": "2026-12-26",
+   "ultima_vez": "2026-12-26",
+   "historial": [
+    [
+     "2026-12-26",
+     59840.0
+    ]
+   ],
+   "duplicado_de": "trovimap-310737-35475200"
   }
  },
  "estado_previo": {
@@ -12299,7 +12373,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-26T01:04+00:00",
+ "actualizado": "2026-12-26T09:44+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
