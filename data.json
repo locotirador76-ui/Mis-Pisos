@@ -12306,7 +12306,8 @@
      93000.0
     ]
    ],
-   "duplicado_de": "trovimap-484095-42155234"
+   "duplicado_de": "trovimap-484095-42155234",
+   "aviso": null
   },
   "trovimap-382244-42156631": {
    "id": "trovimap-382244-42156631",
@@ -12373,7 +12374,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-26T09:44+00:00",
+ "actualizado": "2026-12-26T17:38+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
