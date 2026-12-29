@@ -3799,7 +3799,7 @@
    "id": "trovimap-384948-41762726",
    "fuente": "Trovimap",
    "titulo": "VIVIENDA CENTRICA Crevillent ¡Bienvenido a tu nuevo hogar en el corazón de la ciudad! 🏙️ E",
-   "precio": 99900.0,
+   "precio": 90000.0,
    "precio_antes": null,
    "m2": 85,
    "hab": 3,
@@ -3815,6 +3815,10 @@
     [
      "2026-11-02",
      99900.0
+    ],
+    [
+     "2026-12-29",
+     90000.0
     ]
    ],
    "duplicado_de": "trovimap-382244-41769738",
@@ -8906,7 +8910,7 @@
    "incompleto": false,
    "aviso": "muy barato por m² (321 €/m²): comprueba por qué",
    "primera_vez": "2026-11-24",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "historial": [
     [
      "2026-11-24",
@@ -12631,7 +12635,8 @@
      99900.0
     ]
    ],
-   "duplicado_de": "trovimap-524207-41967526"
+   "duplicado_de": "trovimap-524207-41967526",
+   "aviso": null
   },
   "trovimap-510591-42170094": {
    "id": "trovimap-510591-42170094",
@@ -12654,7 +12659,8 @@
      "2026-12-29",
      93000.0
     ]
-   ]
+   ],
+   "aviso": null
   },
   "trovimap-382244-42170558": {
    "id": "trovimap-382244-42170558",
@@ -12728,7 +12734,8 @@
      116000.0
     ]
    ],
-   "duplicado_de": "trovimap-521988-40323836"
+   "duplicado_de": "trovimap-521988-40323836",
+   "aviso": null
   }
  },
  "estado_previo": {
@@ -12745,7 +12752,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-29T06:57+00:00",
+ "actualizado": "2026-12-29T17:07+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
