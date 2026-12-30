@@ -3908,7 +3908,7 @@
    "id": "trovimap-384948-41775496",
    "fuente": "Trovimap",
    "titulo": "VIVIENDA CENTRICA Crevillent 🏡 Les presentamos esta vivienda cerca del Paseo Fontenay. Muy",
-   "precio": 89000.0,
+   "precio": 85000.0,
    "precio_antes": null,
    "m2": 85,
    "hab": 3,
@@ -3928,6 +3928,10 @@
     [
      "2026-11-11",
      89000.0
+    ],
+    [
+     "2026-12-30",
+     85000.0
     ]
    ],
    "duplicado_de": "trovimap-382244-41787422",
@@ -12763,7 +12767,8 @@
      119900.0
     ]
    ],
-   "duplicado_de": "trovimap-510062-41376354"
+   "duplicado_de": "trovimap-510062-41376354",
+   "aviso": null
   }
  },
  "estado_previo": {
@@ -12780,7 +12785,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-30T06:00+00:00",
+ "actualizado": "2026-12-30T14:02+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
@@ -12892,7 +12897,7 @@
   "Crevillent|80000|120|3": "trovimap-489324-37638001",
   "Crevillent|116500|84|2": "trovimap-382244-41573594",
   "Crevillent|120000|112|3": "trovimap-382244-39804680",
-  "Crevillent|99900|85|3": "trovimap-382244-41769738",
+  "Crevillent|90000|85|3": "trovimap-382244-41769738",
   "Crevillent|89000|85|3": "trovimap-382244-41787422",
   "Crevillent|80000|83|3": "trovimap-524132-41767174",
   "Crevillent|117000|128|3": "trovimap-519334-41766871",
