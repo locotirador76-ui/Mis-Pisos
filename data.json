@@ -6741,7 +6741,7 @@
    "riesgo": null,
    "incompleto": false,
    "primera_vez": "2026-11-08",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-31",
    "historial": [
     [
      "2026-11-08",
@@ -8918,7 +8918,7 @@
    "incompleto": false,
    "aviso": "muy barato por m² (321 €/m²): comprueba por qué",
    "primera_vez": "2026-11-24",
-   "ultima_vez": "2026-12-30",
+   "ultima_vez": "2026-12-31",
    "historial": [
     [
      "2026-11-24",
@@ -12795,7 +12795,8 @@
      "2026-12-31",
      115000.0
     ]
-   ]
+   ],
+   "aviso": null
   }
  },
  "estado_previo": {
@@ -12812,7 +12813,7 @@
   "Agost": "ok",
   "Aspe": "ok"
  },
- "actualizado": "2026-12-31T06:01+00:00",
+ "actualizado": "2026-12-31T14:18+00:00",
  "firmas": {
   "Santa Pola|100000|94|3": "trovimap-386974-40914591",
   "Santa Pola|105000|90|3": "trovimap-382244-26263325",
